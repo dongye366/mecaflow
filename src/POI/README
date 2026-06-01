@@ -1,0 +1,23 @@
+# version 1.1.2.23830 ----
+
+# 源码:
+# config.py					- 参数设置
+# data_pipeline.py				- 用于控制输入输出
+# plotpmi.py					- 绘制PMI曲线
+# plotresult.py					- 绘制输出结果图
+# pmi.py					- 计算PMI相关参数
+# run_poi.py					- 示例主程序
+# single.py					- 计算模块与主程序模块的借口
+# State.py					- 计算概率密度曲线
+# Waveform.py				        - 初始化输入数据
+
+# 示例输入文件:
+# ./input/evt_id/*		                - SAC或者mseed格式的地震数据文件
+# ./input/ctlg_example.pha		        - PALM格式的震相目录文件
+
+# 示例输出文件:
+# ./output/Figure/*.png
+# ./output/Figure/*.pdf
+# ./output/RawResult/no_net.sta_UTCdt.txt
+# ./output/merge_res.py
+# ./output/Example_PhasePolarity.py

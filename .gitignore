@@ -1,0 +1,42 @@
+# 忽略目录
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.DS_Store
+Thumbs.db
+
+# 虚拟环境
+env/
+venv/
+*.env/
+
+# 数据目录（大文件）
+Data/
+temp/
+*.seed
+*.mseed
+*.SAC
+
+# 模型文件
+*.h5
+*.keras
+checkpoint/
+
+# 日志和输出
+*.log
+*.txt
+*.out
+*.png
+*.pdf
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+*.orig
+*.bak
